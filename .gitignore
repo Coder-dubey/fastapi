@@ -276,3 +276,14 @@ $RECYCLE.BIN/
 *.lnk
 
 # End of https://www.gitignore.io/api/linux,macos,python,pycharm,windows,visualstudiocode
+
+
+
+# Environment variables
+.env
+**/.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
